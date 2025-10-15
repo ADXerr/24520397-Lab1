@@ -24,7 +24,7 @@ namespace Lab1
 
             if (!DateTime.TryParse(input, out date))
             {
-                MessageBox.Show("Vui lòng nhập đúng định dạng ngày (vd: 21/03/2003 hoặc 21-03-2003)");
+                MessageBox.Show("Vui lòng nhập đúng ngày và định dạng ngày dd/mm/yyyy hoặc dd-mm-yyyy");
                 BirthDate.Focus();
                 return;
             }

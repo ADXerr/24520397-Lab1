@@ -29,11 +29,6 @@ namespace Lab1
             }
 
             string[] parts = input.Split(',');
-            if (parts.Length < 2)
-            {
-                MessageBox.Show("Sai format! Phải có ít nhất 1 điểm.", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                return;
-            }
 
             string hoTen = parts[0].Trim();
             double[] diem;

@@ -57,6 +57,7 @@
             this.Info.Location = new System.Drawing.Point(16, 162);
             this.Info.Multiline = true;
             this.Info.Name = "Info";
+            this.Info.ReadOnly = true;
             this.Info.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
             this.Info.Size = new System.Drawing.Size(772, 204);
             this.Info.TabIndex = 2;

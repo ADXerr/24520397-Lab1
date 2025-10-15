@@ -67,9 +67,10 @@
             // KetQua
             // 
             this.KetQua.Location = new System.Drawing.Point(102, 252);
+            this.KetQua.Multiline = true;
             this.KetQua.Name = "KetQua";
             this.KetQua.ReadOnly = true;
-            this.KetQua.Size = new System.Drawing.Size(351, 22);
+            this.KetQua.Size = new System.Drawing.Size(351, 178);
             this.KetQua.TabIndex = 3;
             // 
             // Read

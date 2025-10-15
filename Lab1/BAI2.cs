@@ -20,30 +20,25 @@ namespace Lab1
 
         private void Find_Click(object sender, EventArgs e)
         {
-            int num1, num2, num3;
-            string message = "Vui lòng nhập số nguyên!";
-          
-            bool isNum1 = int.TryParse(SoThuNhat.Text.Trim(), out num1);
-            bool isNum2 = int.TryParse(SoThuHai.Text.Trim(), out num2);
-            bool isNum3 = int.TryParse(SoThuBa.Text.Trim(), out num3);
+            double num1, num2, num3;
+            string message = "Vui lòng nhập số hợp lệ!";
 
-            if (!isNum1 || !isNum2 || !isNum3)
+            if (!double.TryParse(SoThuNhat.Text, out num1) ||
+                !double.TryParse(SoThuHai.Text, out num2) ||
+                !double.TryParse(SoThuBa.Text, out num3))
             {
                 MessageBox.Show(message);
             }
             else
             {
-                int max = num1;
-                if (num2 > max) max = num2;
-                else if (num3 > max) max = num3;
-                
-                int min = num1;
-                if (num2 < min) min = num2;
-                else if (num3 < min) min = num3;
+                double max = Math.Max(num1, Math.Max(num2, num3));
+                double min = Math.Min(num1, Math.Min(num2, num3));
+
                 Max.Text = max.ToString();
                 Min.Text = min.ToString();
+
             }
-            
+
         }
 
         private void Delete_Click(object sender, EventArgs e)
